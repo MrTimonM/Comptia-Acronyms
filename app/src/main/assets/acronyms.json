@@ -1,0 +1,1557 @@
+{
+  "3DES": {
+    "full_form": "Triple Digital Encryption Standard",
+    "definition": "A symmetric encryption algorithm that applies the DES cipher three times to each data block for enhanced security.",
+    "scenario": "Used in secure communication protocols to encrypt sensitive data like financial transactions over the internet."
+  },
+  "AAA": {
+    "full_form": "Authentication, Authorization, and Accounting",
+    "definition": "A framework for controlling access to computer resources by verifying user identity, granting permissions, and tracking usage.",
+    "scenario": "A company uses AAA to verify employee credentials when accessing the corporate network, authorize access to specific resources, and log all activities for compliance."
+  },
+  "ABAC": {
+    "full_form": "Attribute-based Access Control",
+    "definition": "An access control method that grants or denies access based on attributes of the user, resource, and environment.",
+    "scenario": "A cloud service uses ABAC to allow access to a document only if the user is in the finance department, the time is during business hours, and the device is company-owned."
+  },
+  "ACL": {
+    "full_form": "Access Control List",
+    "definition": "A list of rules that determines which users or devices are allowed to access a resource and what actions they can perform.",
+    "scenario": "A firewall uses an ACL to only allow traffic from trusted IP addresses and block all others."
+  },
+  "AES": {
+    "full_form": "Advanced Encryption Standard",
+    "definition": "A symmetric encryption algorithm widely used for securing data, replacing DES with stronger security.",
+    "scenario": "Used to encrypt files on a hard drive to protect sensitive information from unauthorized access."
+  },
+  "AES256": {
+    "full_form": "Advanced Encryption Standards 256bit",
+    "definition": "A 256-bit version of AES providing very high security for encrypting data.",
+    "scenario": "Government agencies use AES256 to encrypt classified documents before storing them in secure databases."
+  },
+  "AH": {
+    "full_form": "Authentication Header",
+    "definition": "A protocol used in IPsec to provide integrity and authentication for IP packets.",
+    "scenario": "Used in VPN connections to ensure that data packets have not been tampered with during transmission."
+  },
+  "ALE": {
+    "full_form": "Annualized Loss Expectancy",
+    "definition": "The expected annual financial loss from a risk, calculated as Single Loss Expectancy times Annualized Rate of Occurrence.",
+    "scenario": "A business calculates ALE for a server failure to determine how much to invest in backup systems."
+  },
+  "AP": {
+    "full_form": "Access Point",
+    "definition": "A device that allows wireless devices to connect to a wired network.",
+    "scenario": "An office installs APs to provide Wi-Fi access for employees using laptops and smartphones."
+  },
+  "API": {
+    "full_form": "Application Programming Interface",
+    "definition": "A set of rules and protocols for accessing a software application or web service.",
+    "scenario": "A developer uses an API to integrate weather data into a mobile app."
+  },
+  "APT": {
+    "full_form": "Advanced Persistent Threat",
+    "definition": "A sophisticated, long-term cyber attack aimed at stealing data or disrupting operations.",
+    "scenario": "A nation-state uses APT techniques to infiltrate a company's network and exfiltrate intellectual property over months."
+  },
+  "ARO": {
+    "full_form": "Annualized Rate of Occurrence",
+    "definition": "The expected number of times a risk event will occur in a year.",
+    "scenario": "A company estimates the ARO of phishing attacks to be 12 times per year based on past incidents."
+  },
+  "ARP": {
+    "full_form": "Address Resolution Protocol",
+    "definition": "A protocol for mapping IP addresses to physical MAC addresses on a local network.",
+    "scenario": "Used by devices on a LAN to find the MAC address of another device to send data packets."
+  },
+  "ASLR": {
+    "full_form": "Address Space Layout Randomization",
+    "definition": "A security technique that randomizes the location of data in memory to prevent buffer overflow attacks.",
+    "scenario": "Operating systems use ASLR to make it harder for hackers to exploit vulnerabilities in software."
+  },
+  "ASP": {
+    "full_form": "Application Service Provider",
+    "definition": "A company that provides software applications over the internet on a subscription basis.",
+    "scenario": "A small business uses an ASP for email services instead of hosting their own server."
+  },
+  "AUP": {
+    "full_form": "Acceptable Use Policy",
+    "definition": "A set of rules defining the acceptable use of computer resources in an organization.",
+    "scenario": "Employees must agree to an AUP that prohibits downloading illegal content on company computers."
+  },
+  "AV": {
+    "full_form": "Antivirus",
+    "definition": "Software designed to detect and remove malicious software from computers.",
+    "scenario": "A user installs AV software to scan emails and files for viruses before opening them."
+  },
+  "AV_Asset_Value": {
+    "full_form": "Asset Value",
+    "definition": "The monetary value assigned to an asset for risk assessment purposes.",
+    "scenario": "A company assigns an AV of $100,000 to its customer database for calculating potential losses from a breach."
+  },
+  "BAC": {
+    "full_form": "Business Availability Center",
+    "definition": "A facility designed to ensure business continuity by providing redundant systems and data backup.",
+    "scenario": "A bank uses a BAC to maintain operations during a disaster by switching to backup servers."
+  },
+  "BCP": {
+    "full_form": "Business Continuity Planning",
+    "definition": "The process of creating a plan to ensure critical business functions continue during and after a disaster.",
+    "scenario": "A hospital develops a BCP to keep patient care running if the power goes out."
+  },
+  "BIA": {
+    "full_form": "Business Impact Analysis",
+    "definition": "An assessment of the potential effects of a disruption on business operations.",
+    "scenario": "A retailer conducts a BIA to identify which systems are critical and how long they can be down without major losses."
+  },
+  "BIOS": {
+    "full_form": "Basic Input/Output System",
+    "definition": "Firmware that initializes hardware during the boot process of a computer.",
+    "scenario": "The BIOS checks hardware components like RAM and hard drives when starting up a computer."
+  },
+  "BPA": {
+    "full_form": "Business Partners Agreement",
+    "definition": "A legal agreement outlining the terms of a business partnership.",
+    "scenario": "Two companies sign a BPA to collaborate on a joint project while protecting their intellectual property."
+  },
+  "BPDU": {
+    "full_form": "Bridge Protocol Data Unit",
+    "definition": "A message used by the Spanning Tree Protocol to prevent loops in a network.",
+    "scenario": "Switches exchange BPDUs to determine the best path for data in a redundant network topology."
+  },
+  "BYOD": {
+    "full_form": "Bring Your Own Device",
+    "definition": "A policy allowing employees to use their personal devices for work purposes.",
+    "scenario": "A company implements BYOD to let employees use their smartphones for email, but requires them to install security software."
+  },
+  "CA": {
+    "full_form": "Certificate Authority",
+    "definition": "An entity that issues digital certificates to verify the identity of websites or individuals.",
+    "scenario": "A website obtains a certificate from a CA like VeriSign to enable HTTPS and build user trust."
+  },
+  "CAC": {
+    "full_form": "Common Access Card",
+    "definition": "A smart card used by the U.S. Department of Defense for authentication and access control.",
+    "scenario": "Military personnel use CAC cards to log into secure networks and access classified information."
+  },
+  "CAN": {
+    "full_form": "Controller Area Network",
+    "definition": "A communication protocol used in vehicles for real-time data exchange between electronic control units.",
+    "scenario": "In a car, CAN is used to communicate between the engine control unit and the dashboard for displaying speed and fuel levels."
+  },
+  "CAPTCHA": {
+    "full_form": "Completely Automated Public Turing Test to Tell Computers and Humans Apart",
+    "definition": "A challenge-response test to determine if a user is human, often used to prevent automated attacks.",
+    "scenario": "Websites use CAPTCHA on login forms to stop bots from creating fake accounts."
+  },
+  "CAR": {
+    "full_form": "Corrective Action Report",
+    "definition": "A document outlining steps to fix a problem or improve a process.",
+    "scenario": "After a security breach, a company creates a CAR detailing how to patch vulnerabilities and prevent future incidents."
+  },
+  "CBC": {
+    "full_form": "Cipher Block Chaining",
+    "definition": "A mode of operation for block ciphers that chains blocks together for better security.",
+    "scenario": "Used in AES encryption to ensure that identical plaintext blocks produce different ciphertext blocks."
+  },
+  "CCMP": {
+    "full_form": "Counter-Mode/CBC-Mac Protocol",
+    "definition": "An encryption protocol used in WPA2 for securing wireless networks.",
+    "scenario": "Wi-Fi routers use CCMP to encrypt data transmitted between devices and the access point."
+  },
+  "CCTV": {
+    "full_form": "Closed-circuit Television",
+    "definition": "A system of cameras and monitors used for surveillance in a limited area.",
+    "scenario": "A store uses CCTV to monitor customer activity and deter theft."
+  },
+  "CER": {
+    "full_form": "Certificate",
+    "definition": "A digital certificate used to verify identity or encrypt communications.",
+    "scenario": "A user installs a CER file on their browser to securely connect to a bank's website."
+  },
+  "CER_Cross_over_Error_Rate": {
+    "full_form": "Cross-over Error Rate",
+    "definition": "The point where the false acceptance rate equals the false rejection rate in biometric systems.",
+    "scenario": "Biometric scanners are tuned to minimize CER for accurate identification of users."
+  },
+  "CERT": {
+    "full_form": "Computer Emergency Response Team",
+    "definition": "A group of experts who respond to computer security incidents and provide guidance.",
+    "scenario": "A company's CERT investigates a cyber attack and coordinates with law enforcement."
+  },
+  "CFB": {
+    "full_form": "Cipher Feedback",
+    "definition": "A mode of operation for block ciphers that turns them into stream ciphers.",
+    "scenario": "Used in encryption protocols to secure data streams in real-time communications."
+  },
+  "CHAP": {
+    "full_form": "Challenge Handshake Authentication Protocol",
+    "definition": "An authentication protocol that uses a challenge-response mechanism to verify user identity.",
+    "scenario": "Used in PPP connections to authenticate users without sending passwords in plain text."
+  },
+  "CIO": {
+    "full_form": "Chief Information Officer",
+    "definition": "An executive responsible for managing an organization's information technology and systems.",
+    "scenario": "The CIO oversees the implementation of new software and ensures data security across the company."
+  },
+  "CIRT": {
+    "full_form": "Computer Incident Response Team",
+    "definition": "A team that handles security incidents and minimizes their impact.",
+    "scenario": "When a malware infection is detected, the CIRT isolates affected systems and removes the threat."
+  },
+  "CMS": {
+    "full_form": "Content Management System",
+    "definition": "Software for creating, managing, and publishing digital content.",
+    "scenario": "A website uses a CMS like WordPress to allow non-technical users to update content easily."
+  },
+  "COOP": {
+    "full_form": "Continuity of Operations Plan",
+    "definition": "A plan to ensure essential functions continue during a disaster.",
+    "scenario": "A government agency has a COOP to maintain services like emergency response during a natural disaster."
+  },
+  "COPE": {
+    "full_form": "Corporate Owned, Personally Enabled",
+    "definition": "A mobile device management strategy where the company owns the device but allows personal use.",
+    "scenario": "Employees use company-provided smartphones for both work and personal calls under COPE policies."
+  },
+  "CP": {
+    "full_form": "Contingency Planning",
+    "definition": "The process of preparing for potential disruptions to ensure business continuity.",
+    "scenario": "A business develops a CP that includes data backups and alternative work locations."
+  },
+  "CRC": {
+    "full_form": "Cyclical Redundancy Check",
+    "definition": "An error-detecting code used to check the integrity of data during transmission.",
+    "scenario": "Network protocols use CRC to verify that data packets arrive without corruption."
+  },
+  "CRL": {
+    "full_form": "Certificate Revocation List",
+    "definition": "A list of digital certificates that have been revoked before their expiration.",
+    "scenario": "A CA publishes a CRL so that systems can check if a certificate is still valid."
+  },
+  "CSIRT": {
+    "full_form": "Computer Security Incident Response Team",
+    "definition": "A team dedicated to responding to and mitigating cybersecurity incidents.",
+    "scenario": "The CSIRT at a university investigates a data breach and notifies affected students."
+  },
+  "CSO": {
+    "full_form": "Chief Security Officer",
+    "definition": "An executive responsible for an organization's information security.",
+    "scenario": "The CSO implements policies to protect against cyber threats and ensures compliance with regulations."
+  },
+  "CSP": {
+    "full_form": "Cloud Service Provider",
+    "definition": "A company that offers cloud computing services like storage and processing.",
+    "scenario": "A business uses a CSP like AWS to host its applications without managing physical servers."
+  },
+  "CSR": {
+    "full_form": "Certificate Signing Request",
+    "definition": "A message sent to a CA to request a digital certificate.",
+    "scenario": "A website administrator generates a CSR to obtain an SSL certificate for secure HTTPS connections."
+  },
+  "CSRF": {
+    "full_form": "Cross-site Request Forgery",
+    "definition": "An attack that tricks a user into performing an unwanted action on a web application.",
+    "scenario": "A hacker sends a malicious link that, when clicked, logs the user out of their bank account without their knowledge."
+  },
+  "CSU": {
+    "full_form": "Channel Service Unit",
+    "definition": "A device that connects a terminal to a digital circuit in a WAN.",
+    "scenario": "Used in T1 lines to provide a interface between the router and the telephone company's network."
+  },
+  "CTM": {
+    "full_form": "Counter-Mode",
+    "definition": "A mode of operation for block ciphers that turns them into stream ciphers.",
+    "scenario": "Used in encryption standards like AES-GCM for secure data transmission."
+  },
+  "CTO": {
+    "full_form": "Chief Technology Officer",
+    "definition": "An executive responsible for overseeing the development and implementation of technology.",
+    "scenario": "The CTO leads the adoption of new technologies like AI to improve business processes."
+  },
+  "CTR": {
+    "full_form": "Counter",
+    "definition": "A mode of operation for block ciphers that provides confidentiality and integrity.",
+    "scenario": "Used in secure protocols to encrypt data in a way that each block is independent."
+  },
+  "CYOD": {
+    "full_form": "Choose Your Own Device",
+    "definition": "A policy allowing employees to choose their own devices for work, with company support.",
+    "scenario": "Employees select from a list of approved devices under CYOD, and the company subsidizes the cost."
+  },
+  "DAC": {
+    "full_form": "Discretionary Access Control",
+    "definition": "An access control model where the owner of a resource decides who can access it.",
+    "scenario": "In a file system, the file owner sets permissions to allow or deny access to other users."
+  },
+  "DBA": {
+    "full_form": "Database Administrator",
+    "definition": "A professional responsible for managing and maintaining database systems.",
+    "scenario": "A DBA ensures data integrity, optimizes queries, and secures databases from unauthorized access."
+  },
+  "DDoS": {
+    "full_form": "Distributed Denial of Service",
+    "definition": "An attack that overwhelms a server with traffic from multiple sources to make it unavailable.",
+    "scenario": "Hackers use botnets to launch DDoS attacks on websites, causing them to crash during high-traffic events."
+  },
+  "DEP": {
+    "full_form": "Data Execution Prevention",
+    "definition": "A security feature that prevents code from running in memory regions designated for data.",
+    "scenario": "Windows DEP blocks malware that tries to execute code in data areas of memory."
+  },
+  "DER": {
+    "full_form": "Distinguished Encoding Rules",
+    "definition": "A standard for encoding ASN.1 data structures in binary form.",
+    "scenario": "Used in digital certificates to encode information like public keys in a compact format."
+  },
+  "DES": {
+    "full_form": "Digital Encryption Standard",
+    "definition": "A symmetric encryption algorithm that was widely used but is now considered insecure.",
+    "scenario": "Replaced by AES, DES was used to encrypt data in early secure communications."
+  },
+  "DFIR": {
+    "full_form": "Digital Forensics and Investigation Response",
+    "definition": "The process of investigating cyber incidents using digital evidence.",
+    "scenario": "After a data breach, DFIR experts analyze logs and hard drives to identify the attackers."
+  },
+  "DHCP": {
+    "full_form": "Dynamic Host Configuration Protocol",
+    "definition": "A protocol that automatically assigns IP addresses to devices on a network.",
+    "scenario": "When a new device connects to a Wi-Fi network, DHCP assigns it an IP address from the available pool."
+  },
+  "DHE": {
+    "full_form": "Data-Handling Electronics",
+    "definition": "Components that manage data processing in electronic systems.",
+    "scenario": "In scientific instruments, DHE processes sensor data before transmission."
+  },
+  "DHE_Diffie_Hellman_Ephemeral": {
+    "full_form": "Diffie-Hellman Ephemeral",
+    "definition": "A key exchange protocol that generates temporary keys for each session.",
+    "scenario": "Used in TLS to establish secure connections with unique keys that are discarded after the session."
+  },
+  "DLL": {
+    "full_form": "Dynamic Link Library",
+    "definition": "A file containing code and data that can be used by multiple programs simultaneously.",
+    "scenario": "Windows uses DLLs to share functions like printing between different applications."
+  },
+  "DLP": {
+    "full_form": "Data Loss Prevention",
+    "definition": "Technologies and processes to prevent sensitive data from being leaked or stolen.",
+    "scenario": "A company uses DLP software to block emails containing credit card numbers from being sent outside the organization."
+  },
+  "DMZ": {
+    "full_form": "Demilitarized Zone",
+    "definition": "A network segment that separates internal networks from the internet for added security.",
+    "scenario": "Web servers are placed in a DMZ to allow public access while protecting internal systems from direct internet exposure."
+  },
+  "DNAT": {
+    "full_form": "Destination Network Address Transaction",
+    "definition": "A type of NAT that translates the destination IP address of incoming packets.",
+    "scenario": "Used in firewalls to redirect incoming traffic to internal servers with private IP addresses."
+  },
+  "DNS": {
+    "full_form": "Domain Name Service (Server)",
+    "definition": "A system that translates domain names into IP addresses.",
+    "scenario": "When you type a website URL, DNS resolves it to the server's IP address for connection."
+  },
+  "DoS": {
+    "full_form": "Denial of Service",
+    "definition": "An attack that makes a service unavailable by overwhelming it with requests.",
+    "scenario": "A hacker floods a website with traffic to prevent legitimate users from accessing it."
+  },
+  "DRP": {
+    "full_form": "Disaster Recovery Plan",
+    "definition": "A documented process for recovering IT systems and data after a disaster.",
+    "scenario": "A company has a DRP that includes backing up data to the cloud and testing restores regularly."
+  },
+  "DSA": {
+    "full_form": "Digital Signature Algorithm",
+    "definition": "An algorithm for creating digital signatures to verify the authenticity of messages.",
+    "scenario": "Used in email encryption to ensure that a message has not been altered and comes from the claimed sender."
+  },
+  "DSL": {
+    "full_form": "Digital Subscriber Line",
+    "definition": "A technology for high-speed internet access over telephone lines.",
+    "scenario": "Home users connect to the internet using DSL modems for faster speeds than dial-up."
+  },
+  "DSU": {
+    "full_form": "Data Service Unit",
+    "definition": "A device that connects a computer to a digital circuit for WAN communications.",
+    "scenario": "Used with CSU to provide a interface for T1 or T3 lines in business networks."
+  },
+  "EAP": {
+    "full_form": "Extensible Authentication Protocol",
+    "definition": "A framework for transporting authentication data over networks.",
+    "scenario": "Used in wireless networks to support various authentication methods like certificates or passwords."
+  },
+  "ECB": {
+    "full_form": "Electronic Code Book",
+    "definition": "A mode of operation for block ciphers where each block is encrypted independently.",
+    "scenario": "Simple but insecure for patterns; used in some legacy systems but not recommended for sensitive data."
+  },
+  "ECC": {
+    "full_form": "Elliptic Curve Cryptography",
+    "definition": "A public-key cryptography based on elliptic curves, offering strong security with smaller keys.",
+    "scenario": "Used in mobile devices for secure key exchange due to its efficiency."
+  },
+  "ECDHE": {
+    "full_form": "Elliptic Curve Diffie-Hellman Ephemeral",
+    "definition": "A key exchange protocol using elliptic curves with ephemeral keys for forward secrecy.",
+    "scenario": "Modern TLS connections use ECDHE to establish secure sessions with temporary keys."
+  },
+  "ECDSA": {
+    "full_form": "Elliptic Curve Digital Signature Algorithm",
+    "definition": "A digital signature algorithm based on elliptic curves for verifying message authenticity.",
+    "scenario": "Used in Bitcoin transactions to sign and verify digital currency transfers."
+  },
+  "EFS": {
+    "full_form": "Encrypted File System",
+    "definition": "A feature in Windows that encrypts files on disk to protect them from unauthorized access.",
+    "scenario": "Users enable EFS on sensitive documents so only they can access them even if the drive is stolen."
+  },
+  "EMI": {
+    "full_form": "Electromagnetic Interference",
+    "definition": "Interference caused by electromagnetic radiation from electronic devices.",
+    "scenario": "EMI from power lines can disrupt wireless communications in nearby areas."
+  },
+  "EMP": {
+    "full_form": "Electro Magnetic Pulse",
+    "definition": "A burst of electromagnetic radiation that can disrupt electronic devices.",
+    "scenario": "A nuclear EMP could disable power grids and electronics over a large area."
+  },
+  "ERP": {
+    "full_form": "Enterprise Resource Planning",
+    "definition": "Software for managing business processes like inventory, finance, and HR.",
+    "scenario": "A manufacturing company uses ERP to integrate all departments and track production in real-time."
+  },
+  "ESN": {
+    "full_form": "Electronic Serial Number",
+    "definition": "A unique identifier for mobile devices used in cellular networks.",
+    "scenario": "Carriers use ESN to identify and authenticate phones on their network."
+  },
+  "ESP": {
+    "full_form": "Encapsulated Security Payload",
+    "definition": "A protocol in IPsec that provides confidentiality, integrity, and authentication for IP packets.",
+    "scenario": "Used in VPNs to encrypt and protect data during transmission over public networks."
+  },
+  "EF": {
+    "full_form": "Exposure Factor",
+    "definition": "The percentage of an asset's value that is lost due to a risk event.",
+    "scenario": "If a fire destroys 50% of a server's data, the EF is 0.5 for calculating loss."
+  },
+  "FACL": {
+    "full_form": "File System Access Control List",
+    "definition": "A list of permissions attached to files or directories in a file system.",
+    "scenario": "Linux uses FACL to allow fine-grained access control, such as giving specific users read access to a file."
+  },
+  "FAR": {
+    "full_form": "False Acceptance Rate",
+    "definition": "The rate at which a biometric system incorrectly accepts an unauthorized user.",
+    "scenario": "A fingerprint scanner with high FAR might let imposters access secure areas."
+  },
+  "FDE": {
+    "full_form": "Full Disk Encryption",
+    "definition": "Encrypting the entire hard drive to protect data at rest.",
+    "scenario": "Laptops use FDE so that if stolen, the data remains inaccessible without the decryption key."
+  },
+  "FRR": {
+    "full_form": "False Rejection Rate",
+    "definition": "The rate at which a biometric system incorrectly rejects an authorized user.",
+    "scenario": "A high FRR in a facial recognition system frustrates legitimate users by denying access."
+  },
+  "FTP": {
+    "full_form": "File Transfer Protocol",
+    "definition": "A standard protocol for transferring files over a network.",
+    "scenario": "Users upload website files to a server using FTP."
+  },
+  "FTPS": {
+    "full_form": "Secured File Transfer Protocol",
+    "definition": "A secure version of FTP that uses SSL/TLS for encryption.",
+    "scenario": "Banks use FTPS to securely transfer financial data between systems."
+  },
+  "GCM": {
+    "full_form": "Galois Counter Mode",
+    "definition": "A mode of operation for block ciphers that provides confidentiality and integrity.",
+    "scenario": "Used in TLS 1.2 for encrypting data with authenticated encryption."
+  },
+  "GPG": {
+    "full_form": "Gnu Privacy Guard",
+    "definition": "An open-source implementation of PGP for encrypting and signing data.",
+    "scenario": "Users employ GPG to encrypt emails and ensure only the intended recipient can read them."
+  },
+  "GPO": {
+    "full_form": "Group Policy Object",
+    "definition": "A feature in Windows for managing and configuring user and computer settings.",
+    "scenario": "IT admins use GPO to enforce password policies across all computers in a domain."
+  },
+  "GPS": {
+    "full_form": "Global Positioning System",
+    "definition": "A satellite-based navigation system for determining location.",
+    "scenario": "Smartphones use GPS to provide directions and location-based services."
+  },
+  "GPU": {
+    "full_form": "Graphic Processing Unit",
+    "definition": "A specialized processor for rendering graphics and performing parallel computations.",
+    "scenario": "Video games use GPU to create realistic visuals and effects."
+  },
+  "GRE": {
+    "full_form": "Generic Routing Encapsulation",
+    "definition": "A tunneling protocol that encapsulates packets for transmission over IP networks.",
+    "scenario": "Used in VPNs to create secure tunnels between remote offices."
+  },
+  "HA": {
+    "full_form": "High Availability",
+    "definition": "The ability of a system to remain operational for a high percentage of time.",
+    "scenario": "Data centers use HA configurations with redundant servers to minimize downtime."
+  },
+  "HDD": {
+    "full_form": "Hard Disk Drive",
+    "definition": "A storage device that uses magnetic disks to store data.",
+    "scenario": "Computers use HDDs for long-term storage of files and applications."
+  },
+  "HIDS": {
+    "full_form": "Host-based Intrusion Detection System",
+    "definition": "Software that monitors a single host for suspicious activity.",
+    "scenario": "Installed on servers to detect malware or unauthorized access attempts."
+  },
+  "HIPS": {
+    "full_form": "Host-based Intrusion Prevention System",
+    "definition": "Software that actively blocks intrusions on a host.",
+    "scenario": "HIPS prevents buffer overflow attacks by monitoring and blocking malicious code execution."
+  },
+  "HMAC": {
+    "full_form": "Hashed Message Authentication Code",
+    "definition": "A mechanism for verifying the integrity and authenticity of a message using a hash function and a secret key.",
+    "scenario": "Used in APIs to ensure that requests have not been tampered with."
+  },
+  "HOTP": {
+    "full_form": "HMAC-based One-Time Password",
+    "definition": "A one-time password generated using HMAC for two-factor authentication.",
+    "scenario": "Banks use HOTP for secure login, where users enter a code from their phone."
+  },
+  "HSM": {
+    "full_form": "Hardware Security Module",
+    "definition": "A physical device for securely storing and managing cryptographic keys.",
+    "scenario": "Banks use HSMs to protect encryption keys and perform secure transactions."
+  },
+  "HTML": {
+    "full_form": "Hypertext Markup Language",
+    "definition": "The standard markup language for creating web pages.",
+    "scenario": "Web developers use HTML to structure content like headings and paragraphs on websites."
+  },
+  "HTTP": {
+    "full_form": "Hypertext Transfer Protocol",
+    "definition": "The protocol for transferring data on the web, typically over port 80.",
+    "scenario": "Browsers use HTTP to request and receive web pages from servers."
+  },
+  "HTTPS": {
+    "full_form": "Hypertext Transfer Protocol over SSL/TLS",
+    "definition": "A secure version of HTTP that encrypts data in transit.",
+    "scenario": "Online shopping sites use HTTPS to protect credit card information during transactions."
+  },
+  "HVAC": {
+    "full_form": "Heating, Ventilation and Air Conditioning",
+    "definition": "Systems for controlling temperature, humidity, and air quality in buildings.",
+    "scenario": "Office buildings use HVAC to maintain comfortable conditions for employees."
+  },
+  "IaaS": {
+    "full_form": "Infrastructure as a Service",
+    "definition": "A cloud computing model providing virtualized computing resources over the internet.",
+    "scenario": "Companies use IaaS to rent virtual servers instead of buying physical hardware."
+  },
+  "ICMP": {
+    "full_form": "Internet Control Message Protocol",
+    "definition": "A protocol for sending error messages and operational information in IP networks.",
+    "scenario": "Used by ping to test connectivity and report unreachable hosts."
+  },
+  "ICS": {
+    "full_form": "Industrial Control Systems",
+    "definition": "Systems for monitoring and controlling industrial processes.",
+    "scenario": "Factories use ICS to automate production lines and monitor equipment performance."
+  },
+  "ID": {
+    "full_form": "Identification",
+    "definition": "The process of verifying the identity of a user or device.",
+    "scenario": "Websites require ID through usernames and passwords to access accounts."
+  },
+  "IDEA": {
+    "full_form": "International Data Encryption Algorithm",
+    "definition": "A symmetric encryption algorithm used for securing data.",
+    "scenario": "Used in PGP for encrypting emails before transmission."
+  },
+  "IDF": {
+    "full_form": "Intermediate Distribution Frame",
+    "definition": "A wiring rack in a building for connecting telecommunications cables.",
+    "scenario": "Network cables from different floors terminate at the IDF for distribution."
+  },
+  "IdP": {
+    "full_form": "Identity Provider",
+    "definition": "A service that manages digital identities and provides authentication.",
+    "scenario": "Google acts as an IdP for websites allowing users to log in with their Google account."
+  },
+  "IDS": {
+    "full_form": "Intrusion Detection System",
+    "definition": "A system that monitors network traffic for suspicious activity.",
+    "scenario": "A company deploys IDS to alert administrators of potential hacking attempts."
+  },
+  "IEEE": {
+    "full_form": "Institute of Electrical and Electronic Engineers",
+    "definition": "A professional organization that develops standards for technology.",
+    "scenario": "IEEE sets standards for wireless networks like Wi-Fi."
+  },
+  "IIS": {
+    "full_form": "Internet Information System",
+    "definition": "A web server software developed by Microsoft for hosting websites.",
+    "scenario": "Windows servers use IIS to serve web pages and applications."
+  },
+  "IKE": {
+    "full_form": "Internet Key Exchange",
+    "definition": "A protocol for establishing security associations in IPsec.",
+    "scenario": "Used in VPN setup to negotiate encryption keys between devices."
+  },
+  "IM": {
+    "full_form": "Instant Messaging",
+    "definition": "Real-time communication via text messages over the internet.",
+    "scenario": "Employees use IM apps like Slack to collaborate on projects."
+  },
+  "IMAP4": {
+    "full_form": "Internet Message Access Protocol v4",
+    "definition": "A protocol for accessing email messages on a server.",
+    "scenario": "Email clients use IMAP4 to sync messages across multiple devices."
+  },
+  "IoT": {
+    "full_form": "Internet of Things",
+    "definition": "A network of physical devices connected to the internet for data exchange.",
+    "scenario": "Smart homes use IoT devices like thermostats that can be controlled remotely."
+  },
+  "IP": {
+    "full_form": "Internet Protocol",
+    "definition": "The principal protocol for routing data packets across networks.",
+    "scenario": "IP assigns addresses to devices and directs data from source to destination."
+  },
+  "IPSec": {
+    "full_form": "Internet Protocol Security",
+    "definition": "A suite of protocols for securing IP communications.",
+    "scenario": "Used in VPNs to encrypt and authenticate data packets."
+  },
+  "IR": {
+    "full_form": "Incident Response",
+    "definition": "The process of handling and mitigating security incidents.",
+    "scenario": "After detecting a breach, the IR team isolates affected systems and investigates the cause."
+  },
+  "IR_Infrared": {
+    "full_form": "Infrared",
+    "definition": "Electromagnetic radiation used for remote controls and sensors.",
+    "scenario": "TV remotes use IR to send signals to change channels."
+  },
+  "IRC": {
+    "full_form": "Internet Relay Chat",
+    "definition": "A protocol for real-time text messaging in chat rooms.",
+    "scenario": "Users join IRC channels to discuss topics and share information."
+  },
+  "IRP": {
+    "full_form": "Incident Response Plan",
+    "definition": "A documented plan for responding to security incidents.",
+    "scenario": "Organizations follow IRP to contain breaches and recover systems quickly."
+  },
+  "ISA": {
+    "full_form": "Interconnection Security Agreement",
+    "definition": "An agreement defining security requirements for connecting networks.",
+    "scenario": "Two companies sign an ISA before linking their networks to ensure data protection."
+  },
+  "ISP": {
+    "full_form": "Internet Service Provider",
+    "definition": "A company that provides internet access to customers.",
+    "scenario": "Home users subscribe to an ISP like Comcast for broadband internet."
+  },
+  "ISSO": {
+    "full_form": "Information Systems Security Officer",
+    "definition": "A person responsible for the security of information systems.",
+    "scenario": "The ISSO ensures compliance with security policies and manages risk assessments."
+  },
+  "ITCP": {
+    "full_form": "IT Contingency Plan",
+    "definition": "A plan for maintaining or recovering IT operations during disruptions.",
+    "scenario": "A business has an ITCP that includes offsite backups and failover systems."
+  },
+  "IV": {
+    "full_form": "Initialization Vector",
+    "definition": "A random value used with encryption to ensure unique ciphertext for identical plaintext.",
+    "scenario": "AES uses IV to prevent patterns in encrypted data that could be exploited."
+  },
+  "KDC": {
+    "full_form": "Key Distribution Center",
+    "definition": "A server that distributes encryption keys in Kerberos authentication.",
+    "scenario": "In a Windows domain, the KDC issues tickets for secure access to resources."
+  },
+  "KEK": {
+    "full_form": "Key Encryption Key",
+    "definition": "A key used to encrypt other keys for secure storage or transmission.",
+    "scenario": "HSMs use KEK to protect master keys from unauthorized access."
+  },
+  "L2TP": {
+    "full_form": "Layer 2 Tunneling Protocol",
+    "definition": "A protocol for tunneling data over IP networks, often used with IPsec.",
+    "scenario": "VPN clients use L2TP to create secure tunnels to corporate networks."
+  },
+  "LAN": {
+    "full_form": "Local Area Network",
+    "definition": "A network connecting computers within a limited area like a home or office.",
+    "scenario": "Office computers connect to a LAN for sharing files and printers."
+  },
+  "LDAP": {
+    "full_form": "Lightweight Directory Access Protocol",
+    "definition": "A protocol for accessing and managing directory services.",
+    "scenario": "Companies use LDAP to centralize user accounts and authenticate logins."
+  },
+  "LEAP": {
+    "full_form": "Lightweight Extensible Authentication Protocol",
+    "definition": "An authentication protocol for wireless networks, now deprecated.",
+    "scenario": "Older Wi-Fi systems used LEAP for secure connections, but it's vulnerable to attacks."
+  },
+  "MaaS": {
+    "full_form": "Monitoring as a Service",
+    "definition": "A cloud service for monitoring IT infrastructure and applications.",
+    "scenario": "Businesses use MaaS to track server performance and detect issues remotely."
+  },
+  "MAC": {
+    "full_form": "Mandatory Access Control",
+    "definition": "An access control model where access is based on security labels and clearance levels.",
+    "scenario": "Government systems use MAC to restrict access to classified information based on user clearance."
+  },
+  "MAC_Media_Access_Control": {
+    "full_form": "Media Access Control",
+    "definition": "A unique identifier assigned to network interfaces for communications.",
+    "scenario": "Ethernet cards have MAC addresses to identify devices on a local network."
+  },
+  "MAC_Message_Authentication_Code": {
+    "full_form": "Message Authentication Code",
+    "definition": "A short piece of information used to authenticate a message and ensure integrity.",
+    "scenario": "Used in secure communications to verify that data has not been altered."
+  },
+  "MAN": {
+    "full_form": "Metropolitan Area Network",
+    "definition": "A network spanning a city or large campus, larger than a LAN but smaller than a WAN.",
+    "scenario": "Universities use MANs to connect buildings across campus for high-speed data transfer."
+  },
+  "MBR": {
+    "full_form": "Master Boot Record",
+    "definition": "The first sector of a hard drive containing the boot loader and partition table.",
+    "scenario": "The MBR loads the operating system when the computer starts up."
+  },
+  "MD5": {
+    "full_form": "Message Digest 5",
+    "definition": "A cryptographic hash function producing a 128-bit hash value.",
+    "scenario": "Used for checksums to verify file integrity, though now considered insecure for security."
+  },
+  "MDF": {
+    "full_form": "Main Distribution Frame",
+    "definition": "A wiring rack in a building for connecting external telecommunications lines.",
+    "scenario": "Telephone lines from the street enter at the MDF and distribute to internal extensions."
+  },
+  "MDM": {
+    "full_form": "Mobile Device Management",
+    "definition": "Software for managing and securing mobile devices in an organization.",
+    "scenario": "Companies use MDM to remotely wipe data from lost company phones."
+  },
+  "MFA": {
+    "full_form": "Multi-Factor Authentication",
+    "definition": "Authentication requiring two or more verification methods.",
+    "scenario": "Banks require MFA with a password and a code sent to your phone for secure login."
+  },
+  "MFD": {
+    "full_form": "Multi-function Device",
+    "definition": "A device that combines printing, scanning, copying, and faxing.",
+    "scenario": "Office MFDs save space by integrating multiple functions into one machine."
+  },
+  "MITM": {
+    "full_form": "Man-in-the-Middle",
+    "definition": "An attack where an attacker intercepts and possibly alters communications between two parties.",
+    "scenario": "On public Wi-Fi, an attacker performs MITM to steal login credentials."
+  },
+  "MMS": {
+    "full_form": "Multimedia Message Service",
+    "definition": "A standard for sending multimedia content via text messages.",
+    "scenario": "Users send photos and videos through MMS on their phones."
+  },
+  "MOA": {
+    "full_form": "Memorandum of Agreement",
+    "definition": "A formal agreement between parties outlining cooperation terms.",
+    "scenario": "Two organizations sign an MOA to share resources for a joint project."
+  },
+  "MOU": {
+    "full_form": "Memorandum of Understanding",
+    "definition": "A non-binding agreement expressing intent to cooperate.",
+    "scenario": "Companies use MOU to outline preliminary terms before a formal contract."
+  },
+  "MPLS": {
+    "full_form": "Multi-protocol Label Switching",
+    "definition": "A routing technique that directs data based on labels rather than IP addresses.",
+    "scenario": "ISPs use MPLS to efficiently route traffic across their networks."
+  },
+  "MSCHAP": {
+    "full_form": "Microsoft Challenge Handshake Authentication Protocol",
+    "definition": "An authentication protocol used in Windows networks.",
+    "scenario": "Used for secure logins in VPN connections to Microsoft servers."
+  },
+  "MSP": {
+    "full_form": "Managed Service Provider",
+    "definition": "A company that manages IT services for clients.",
+    "scenario": "Businesses outsource IT support to an MSP for 24/7 monitoring and maintenance."
+  },
+  "MTBF": {
+    "full_form": "Mean Time Between Failures",
+    "definition": "The average time between failures of a system or component.",
+    "scenario": "Manufacturers calculate MTBF for hard drives to predict reliability."
+  },
+  "MTTF": {
+    "full_form": "Mean Time to Failure",
+    "definition": "The average time until a system or component fails.",
+    "scenario": "Used in reliability engineering to estimate lifespan of equipment."
+  },
+  "MTTR": {
+    "full_form": "Mean Time to Recover or Mean Time to Repair",
+    "definition": "The average time to restore a system after a failure.",
+    "scenario": "Data centers aim to minimize MTTR for servers to reduce downtime."
+  },
+  "MTU": {
+    "full_form": "Maximum Transmission Unit",
+    "definition": "The largest size of a data packet that can be transmitted over a network.",
+    "scenario": "Ethernet networks have an MTU of 1500 bytes for optimal performance."
+  },
+  "NAC": {
+    "full_form": "Network Access Control",
+    "definition": "Technologies for controlling access to a network based on compliance.",
+    "scenario": "Corporate networks use NAC to ensure devices have antivirus before connecting."
+  },
+  "NAT": {
+    "full_form": "Network Address Translation",
+    "definition": "A method of mapping private IP addresses to public ones for internet access.",
+    "scenario": "Home routers use NAT to allow multiple devices to share one public IP address."
+  },
+  "NDA": {
+    "full_form": "Non-disclosure Agreement",
+    "definition": "A legal contract to protect confidential information.",
+    "scenario": "Companies sign NDAs before sharing trade secrets with partners."
+  },
+  "NFC": {
+    "full_form": "Near Field Communication",
+    "definition": "A short-range wireless technology for data exchange between devices.",
+    "scenario": "Used for contactless payments with credit cards and smartphones."
+  },
+  "NGAC": {
+    "full_form": "Next Generation Access Control",
+    "definition": "An advanced access control model using attributes and policies.",
+    "scenario": "Modern systems use NGAC for dynamic access based on user roles and context."
+  },
+  "NIDS": {
+    "full_form": "Network-based Intrusion Detection System",
+    "definition": "A system that monitors network traffic for intrusions.",
+    "scenario": "Placed at network boundaries to detect and alert on suspicious activity."
+  },
+  "NIPS": {
+    "full_form": "Network-based Intrusion Prevention System",
+    "definition": "A system that actively blocks network intrusions.",
+    "scenario": "NIPS stops DDoS attacks by filtering malicious traffic."
+  },
+  "NIST": {
+    "full_form": "National Institute of Standards & Technology",
+    "definition": "A U.S. agency that develops standards for technology and security.",
+    "scenario": "NIST publishes guidelines for cybersecurity frameworks used by organizations."
+  },
+  "NTFS": {
+    "full_form": "New Technology File System",
+    "definition": "A file system for Windows that supports large files and security features.",
+    "scenario": "Windows uses NTFS for hard drives to provide file permissions and encryption."
+  },
+  "NTLM": {
+    "full_form": "New Technology LAN Manager",
+    "definition": "An authentication protocol used in Windows networks.",
+    "scenario": "Used for single sign-on in Active Directory environments."
+  },
+  "NTP": {
+    "full_form": "Network Time Protocol",
+    "definition": "A protocol for synchronizing clocks over networks.",
+    "scenario": "Servers use NTP to keep accurate time for logging and security events."
+  },
+  "OAUTH": {
+    "full_form": "Open Authorization",
+    "definition": "An open standard for access delegation.",
+    "scenario": "Apps use OAuth to access user data from services like Google without passwords."
+  },
+  "OCSP": {
+    "full_form": "Online Certificate Status Protocol",
+    "definition": "A protocol for checking the revocation status of digital certificates.",
+    "scenario": "Browsers use OCSP to verify if a website's certificate is still valid."
+  },
+  "OID": {
+    "full_form": "Object Identifier",
+    "definition": "A unique identifier for objects in a hierarchical namespace.",
+    "scenario": "Used in SNMP to identify managed objects in network devices."
+  },
+  "OS": {
+    "full_form": "Operating System",
+    "definition": "Software that manages computer hardware and provides services for applications.",
+    "scenario": "Windows, macOS, and Linux are OS that run on computers and manage resources."
+  },
+  "OTA": {
+    "full_form": "Over The Air",
+    "definition": "Updates or data transmitted wirelessly to devices.",
+    "scenario": "Smartphones receive OTA updates to fix security vulnerabilities."
+  },
+  "OVAL": {
+    "full_form": "Open Vulnerability Assessment Language",
+    "definition": "A language for expressing security vulnerabilities and assessments.",
+    "scenario": "Used by security tools to define and check for known vulnerabilities."
+  },
+  "P12": {
+    "full_form": "PKCS #12",
+    "definition": "A standard for storing private keys and certificates in a file.",
+    "scenario": "Users export certificates in P12 format for backup or transfer."
+  },
+  "P2P": {
+    "full_form": "Peer to Peer",
+    "definition": "A network model where devices communicate directly without a central server.",
+    "scenario": "File-sharing apps like BitTorrent use P2P to distribute files among users."
+  },
+  "PaaS": {
+    "full_form": "Platform as a Service",
+    "definition": "A cloud computing model providing a platform for developing and deploying applications.",
+    "scenario": "Developers use PaaS like Heroku to build and host web apps without managing servers."
+  },
+  "PAC": {
+    "full_form": "Proxy Auto Configuration",
+    "definition": "A file that defines how web browsers should use proxies.",
+    "scenario": "Companies use PAC files to route traffic through corporate proxies."
+  },
+  "PAM": {
+    "full_form": "Pluggable Authentication Modules",
+    "definition": "A framework for integrating multiple authentication methods in Linux.",
+    "scenario": "Linux systems use PAM to support passwords, biometrics, and smart cards."
+  },
+  "PAP": {
+    "full_form": "Password Authentication Protocol",
+    "definition": "A simple authentication protocol that sends passwords in plain text.",
+    "scenario": "Used in PPP connections, but insecure without encryption."
+  },
+  "PAT": {
+    "full_form": "Port Address Translation",
+    "definition": "A type of NAT that maps multiple private addresses to one public address using ports.",
+    "scenario": "Routers use PAT to allow many devices to share one internet connection."
+  },
+  "PBKDF2": {
+    "full_form": "Password-based Key Derivation Function 2",
+    "definition": "A function for deriving cryptographic keys from passwords.",
+    "scenario": "Used to securely hash passwords for storage in databases."
+  },
+  "PBX": {
+    "full_form": "Private Branch Exchange",
+    "definition": "A telephone system within an organization that switches calls internally.",
+    "scenario": "Office PBX handles internal calls and connects to external lines."
+  },
+  "PCAP": {
+    "full_form": "Packet Capture",
+    "definition": "A tool or format for capturing and analyzing network packets.",
+    "scenario": "Network administrators use PCAP to troubleshoot connectivity issues."
+  },
+  "PEAP": {
+    "full_form": "Protected Extensible Authentication Protocol",
+    "definition": "An authentication protocol that provides secure wireless connections.",
+    "scenario": "Used in enterprise Wi-Fi to authenticate users with certificates or passwords."
+  },
+  "PED": {
+    "full_form": "Personal Electronic Device",
+    "definition": "Portable electronic devices like smartphones and tablets.",
+    "scenario": "Employees use PEDs for work, but policies restrict their use in secure areas."
+  },
+  "PEM": {
+    "full_form": "Privacy-enhanced Electronic Mail",
+    "definition": "A format for storing and transmitting cryptographic keys and certificates.",
+    "scenario": "Used for SSL certificates in web servers."
+  },
+  "PFS": {
+    "full_form": "Perfect Forward Secrecy",
+    "definition": "A property ensuring that compromising one session key doesn't affect past sessions.",
+    "scenario": "TLS with PFS uses unique keys per session to protect against key compromise."
+  },
+  "PFX": {
+    "full_form": "Personal Exchange Format",
+    "definition": "A file format for storing private keys and certificates.",
+    "scenario": "Used to import/export certificates in Windows systems."
+  },
+  "PGP": {
+    "full_form": "Pretty Good Privacy",
+    "definition": "A program for encrypting and decrypting emails and files.",
+    "scenario": "Users employ PGP to send secure emails that only the recipient can read."
+  },
+  "PHI": {
+    "full_form": "Personal Health Information",
+    "definition": "Any information about health status or healthcare that can identify an individual.",
+    "scenario": "Hospitals protect PHI under HIPAA to prevent unauthorized access to patient records."
+  },
+  "PII": {
+    "full_form": "Personally Identifiable Information",
+    "definition": "Data that can be used to identify an individual, like name, address, or SSN.",
+    "scenario": "Companies encrypt PII in databases to comply with privacy regulations."
+  },
+  "PIV": {
+    "full_form": "Personal Identity Verification",
+    "definition": "A standard for smart cards used for physical and logical access control.",
+    "scenario": "Government employees use PIV cards to enter buildings and access systems."
+  },
+  "PKI": {
+    "full_form": "Public Key Infrastructure",
+    "definition": "A system for managing digital certificates and public-key encryption.",
+    "scenario": "Websites use PKI to enable HTTPS with certificates from trusted CAs."
+  },
+  "POODLE": {
+    "full_form": "Padding Oracle on Downgrade Legacy Encryption",
+    "definition": "A vulnerability in SSL 3.0 that allows attackers to decrypt secure connections.",
+    "scenario": "Patched by disabling SSL 3.0 in browsers and servers."
+  },
+  "POP": {
+    "full_form": "Post Office Protocol",
+    "definition": "A protocol for retrieving emails from a server.",
+    "scenario": "Email clients use POP to download messages to the local device."
+  },
+  "POTS": {
+    "full_form": "Plain Old Telephone Service",
+    "definition": "Traditional analog telephone service.",
+    "scenario": "Home phones use POTS for basic voice communication."
+  },
+  "PPP": {
+    "full_form": "Point-to-Point Protocol",
+    "definition": "A protocol for direct connections between two nodes.",
+    "scenario": "Used for dial-up internet and VPN connections."
+  },
+  "PPTP": {
+    "full_form": "Point-to-Point Tunneling Protocol",
+    "definition": "A protocol for creating VPNs over IP networks.",
+    "scenario": "Older VPN setups used PPTP for secure remote access."
+  },
+  "PSK": {
+    "full_form": "Pre-shared Key",
+    "definition": "A secret key shared between parties for encryption.",
+    "scenario": "Wi-Fi networks use PSK for WPA security, entered as a passphrase."
+  },
+  "PTZ": {
+    "full_form": "Pan-Tilt-Zoom",
+    "definition": "A camera feature allowing remote control of direction and magnification.",
+    "scenario": "Security cameras use PTZ to monitor large areas by panning and zooming."
+  },
+  "RA": {
+    "full_form": "Recovery Agent",
+    "definition": "An entity that can recover encrypted data if keys are lost.",
+    "scenario": "In EFS, the RA can decrypt files if the user's key is compromised."
+  },
+  "RA_Registration_Authority": {
+    "full_form": "Registration Authority",
+    "definition": "An entity that verifies identities before issuing certificates in PKI.",
+    "scenario": "The RA checks documents before the CA issues digital certificates."
+  },
+  "RAD": {
+    "full_form": "Rapid Application Development",
+    "definition": "A software development approach emphasizing quick prototyping.",
+    "scenario": "Teams use RAD tools to build and test apps rapidly for user feedback."
+  },
+  "RADIUS": {
+    "full_form": "Remote Authentication Dial-in User Server",
+    "definition": "A protocol for authenticating and authorizing network access.",
+    "scenario": "Wireless networks use RADIUS servers to manage user logins."
+  },
+  "RAID": {
+    "full_form": "Redundant Array of Inexpensive Disks",
+    "definition": "A technology for combining multiple disks for improved performance and reliability.",
+    "scenario": "Servers use RAID to protect data by mirroring drives."
+  },
+  "RAS": {
+    "full_form": "Remote Access Server",
+    "definition": "A server that allows remote users to connect to a network.",
+    "scenario": "VPN gateways act as RAS for employees working from home."
+  },
+  "RAT": {
+    "full_form": "Remote Access Trojan",
+    "definition": "Malware that allows unauthorized remote control of a computer.",
+    "scenario": "Hackers install RATs to steal data or spy on victims."
+  },
+  "RBAC": {
+    "full_form": "Role-based Access Control",
+    "definition": "An access control model based on user roles and permissions.",
+    "scenario": "A company assigns roles like 'manager' or 'employee' to control access to files."
+  },
+  "RBAC_Rule_based_Access_Control": {
+    "full_form": "Rule-based Access Control",
+    "definition": "Access control based on predefined rules and conditions.",
+    "scenario": "Firewalls use RBAC to allow traffic based on source IP and port."
+  },
+  "RC4": {
+    "full_form": "Rivest Cipher version 4",
+    "definition": "A stream cipher used for encryption, now considered insecure.",
+    "scenario": "Older Wi-Fi protocols used RC4, but it's vulnerable to attacks."
+  },
+  "RDP": {
+    "full_form": "Remote Desktop Protocol",
+    "definition": "A protocol for remote access to a computer's desktop.",
+    "scenario": "IT support uses RDP to troubleshoot issues on user computers."
+  },
+  "RFID": {
+    "full_form": "Radio Frequency Identifier",
+    "definition": "Technology using electromagnetic fields to identify tagged objects.",
+    "scenario": "Retail stores use RFID tags on products for inventory tracking."
+  },
+  "RIPEMD": {
+    "full_form": "RACE Integrity Primitives Evaluation Message Digest",
+    "definition": "A cryptographic hash function, alternative to MD5 and SHA.",
+    "scenario": "Used in some security protocols for message integrity."
+  },
+  "ROI": {
+    "full_form": "Return on Investment",
+    "definition": "A measure of the profitability of an investment.",
+    "scenario": "Companies calculate ROI for security investments to justify costs."
+  },
+  "RMF": {
+    "full_form": "Risk Management Framework",
+    "definition": "A process for managing security and privacy risks.",
+    "scenario": "NIST's RMF helps organizations assess and mitigate risks."
+  },
+  "RPO": {
+    "full_form": "Recovery Point Objective",
+    "definition": "The maximum acceptable amount of data loss in a disaster.",
+    "scenario": "A business sets RPO to 1 hour, meaning backups must capture data within that window."
+  },
+  "RSA": {
+    "full_form": "Rivest, Shamir, & Adleman",
+    "definition": "An asymmetric encryption algorithm widely used for secure data transmission.",
+    "scenario": "Used for encrypting emails and securing web connections."
+  },
+  "RTBH": {
+    "full_form": "Remotely Triggered Black Hole",
+    "definition": "A technique to drop traffic from a specific source by routing it to a null interface.",
+    "scenario": "ISPs use RTBH to mitigate DDoS attacks by blackholing malicious IP addresses."
+  },
+  "RTO": {
+    "full_form": "Recovery Time Objective",
+    "definition": "The target time to restore systems after a disruption.",
+    "scenario": "A bank aims for RTO of 4 hours to resume operations after a disaster."
+  },
+  "RTOS": {
+    "full_form": "Real-time Operating System",
+    "definition": "An OS designed for real-time applications with strict timing requirements.",
+    "scenario": "Embedded systems in cars use RTOS for timely control of brakes and engines."
+  },
+  "RTP": {
+    "full_form": "Real-time Transport Protocol",
+    "definition": "A protocol for delivering audio and video over IP networks.",
+    "scenario": "Video conferencing apps use RTP to stream media in real-time."
+  },
+  "S/MIME": {
+    "full_form": "Secure/Multipurpose Internet Mail Extensions",
+    "definition": "A standard for encrypting and signing email messages.",
+    "scenario": "Email clients use S/MIME to ensure emails are secure and authentic."
+  },
+  "SaaS": {
+    "full_form": "Software as a Service",
+    "definition": "A cloud computing model delivering software over the internet.",
+    "scenario": "Users access tools like Google Docs via SaaS without installing software."
+  },
+  "SAML": {
+    "full_form": "Security Assertions Markup Language",
+    "definition": "An XML-based standard for exchanging authentication data.",
+    "scenario": "Used for single sign-on between different web applications."
+  },
+  "SAN": {
+    "full_form": "Storage Area Network",
+    "definition": "A dedicated network for storage devices to communicate.",
+    "scenario": "Data centers use SAN for high-speed access to shared storage."
+  },
+  "SAN_Subject_Alternative_Name": {
+    "full_form": "Subject Alternative Name",
+    "definition": "An extension in certificates allowing multiple domain names.",
+    "scenario": "SSL certificates use SAN to secure www.example.com and example.com."
+  },
+  "SCADA": {
+    "full_form": "System Control and Data Acquisition",
+    "definition": "A system for monitoring and controlling industrial processes.",
+    "scenario": "Power plants use SCADA to monitor and adjust equipment remotely."
+  },
+  "SCAP": {
+    "full_form": "Security Content Automation Protocol",
+    "definition": "A suite of standards for automating security assessments.",
+    "scenario": "Tools use SCAP to scan systems for vulnerabilities automatically."
+  },
+  "SCEP": {
+    "full_form": "Simple Certificate Enrollment Protocol",
+    "definition": "A protocol for issuing and managing digital certificates.",
+    "scenario": "Mobile devices use SCEP to obtain certificates for secure connections."
+  },
+  "SCP": {
+    "full_form": "Secure Copy",
+    "definition": "A protocol for securely transferring files over a network.",
+    "scenario": "Administrators use SCP to copy files between servers without exposing data."
+  },
+  "SCSI": {
+    "full_form": "Small Computer System Interface",
+    "definition": "A standard for connecting peripheral devices to computers.",
+    "scenario": "Servers use SCSI for high-speed connections to hard drives."
+  },
+  "SDK": {
+    "full_form": "Software Development Kit",
+    "definition": "A set of tools for developing software applications.",
+    "scenario": "Developers use Android SDK to build mobile apps."
+  },
+  "SDLC": {
+    "full_form": "Software Development Life Cycle",
+    "definition": "A process for planning, creating, testing, and deploying software.",
+    "scenario": "Teams follow SDLC to ensure software is secure and meets requirements."
+  },
+  "SDLM": {
+    "full_form": "Software Development Life Cycle Methodology",
+    "definition": "Methods and practices for managing the software development process.",
+    "scenario": "Agile and Waterfall are SDLM approaches for building software."
+  },
+  "SDN": {
+    "full_form": "Software Defined Network",
+    "definition": "A network architecture that separates control and data planes.",
+    "scenario": "Data centers use SDN to dynamically manage traffic and improve efficiency."
+  },
+  "SED": {
+    "full_form": "Self-encrypting Drive",
+    "definition": "A hard drive that automatically encrypts data.",
+    "scenario": "Laptops with SED protect data even if the drive is removed."
+  },
+  "SEH": {
+    "full_form": "Structured Exception Handler",
+    "definition": "A mechanism in Windows for handling software exceptions.",
+    "scenario": "Used to catch and manage errors in programs to prevent crashes."
+  },
+  "SFTP": {
+    "full_form": "Secured File Transfer Protocol",
+    "definition": "A secure version of FTP using SSH for encryption.",
+    "scenario": "Used to transfer files securely over the internet."
+  },
+  "SHA": {
+    "full_form": "Secure Hashing Algorithm",
+    "definition": "A family of cryptographic hash functions for data integrity.",
+    "scenario": "Used to verify that downloaded files have not been tampered with."
+  },
+  "SHTTP": {
+    "full_form": "Secure Hypertext Transfer Protocol",
+    "definition": "An early protocol for secure web communications, now replaced by HTTPS.",
+    "scenario": "Predecessor to HTTPS for encrypting web traffic."
+  },
+  "SIEM": {
+    "full_form": "Security Information and Event Management",
+    "definition": "A system for collecting and analyzing security logs.",
+    "scenario": "Organizations use SIEM to detect and respond to threats in real-time."
+  },
+  "SIM": {
+    "full_form": "Subscriber Identity Module",
+    "definition": "A chip in mobile devices storing user identity and data.",
+    "scenario": "Phones use SIM cards to connect to cellular networks."
+  },
+  "SLA": {
+    "full_form": "Service Level Agreement",
+    "definition": "A contract defining service quality and responsibilities.",
+    "scenario": "Cloud providers offer SLA guaranteeing 99.9% uptime."
+  },
+  "SLE": {
+    "full_form": "Single Loss Expectancy",
+    "definition": "The monetary value of a single loss event.",
+    "scenario": "Calculated as AV times EF to assess financial impact of risks."
+  },
+  "SMB": {
+    "full_form": "Server Message Block",
+    "definition": "A protocol for sharing files and printers in networks.",
+    "scenario": "Windows networks use SMB for file sharing between computers."
+  },
+  "SMS": {
+    "full_form": "Short Message Service",
+    "definition": "A service for sending text messages between mobile devices.",
+    "scenario": "Users send SMS for quick communication and two-factor authentication."
+  },
+  "SMTP": {
+    "full_form": "Simple Mail Transfer Protocol",
+    "definition": "A protocol for sending emails over the internet.",
+    "scenario": "Email servers use SMTP to relay messages to recipients."
+  },
+  "SMTPS": {
+    "full_form": "Simple Mail Transfer Protocol Secure",
+    "definition": "A secure version of SMTP using SSL/TLS.",
+    "scenario": "Used for encrypted email transmission."
+  },
+  "SNMP": {
+    "full_form": "Simple Network Management Protocol",
+    "definition": "A protocol for managing and monitoring network devices.",
+    "scenario": "Network admins use SNMP to check router status and configure settings."
+  },
+  "SOAP": {
+    "full_form": "Simple Object Access Protocol",
+    "definition": "A protocol for exchanging structured information in web services.",
+    "scenario": "APIs use SOAP for secure data exchange between applications."
+  },
+  "SoC": {
+    "full_form": "System on Chip",
+    "definition": "An integrated circuit with all components of a computer on a single chip.",
+    "scenario": "Smartphones use SoC for processing, memory, and connectivity."
+  },
+  "SPF": {
+    "full_form": "Sender Policy Framework",
+    "definition": "An email authentication method to prevent spoofing.",
+    "scenario": "Domains publish SPF records to specify authorized email servers."
+  },
+  "SPIM": {
+    "full_form": "Spam over Internet Messaging",
+    "definition": "Unsolicited messages sent via instant messaging.",
+    "scenario": "Users receive SPIM in chat apps, similar to email spam."
+  },
+  "SPoF": {
+    "full_form": "Single Point of Failure",
+    "definition": "A component whose failure would cause the entire system to fail.",
+    "scenario": "A single server acting as SPoF can be mitigated with redundancy."
+  },
+  "SQL": {
+    "full_form": "Structured Query Language",
+    "definition": "A language for managing and querying relational databases.",
+    "scenario": "Developers use SQL to retrieve and update data in databases."
+  },
+  "SRTP": {
+    "full_form": "Secure Real-Time Protocol",
+    "definition": "A secure version of RTP for encrypted media streaming.",
+    "scenario": "Video calls use SRTP to protect audio and video from eavesdropping."
+  },
+  "SSD": {
+    "full_form": "Solid State Drive",
+    "definition": "A storage device using flash memory for faster access than HDD.",
+    "scenario": "Computers use SSD for quick boot times and application loading."
+  },
+  "SSH": {
+    "full_form": "Secure Shell",
+    "definition": "A protocol for secure remote access to computers.",
+    "scenario": "Administrators use SSH to manage servers securely over the internet."
+  },
+  "SSID": {
+    "full_form": "Service Set Identifier",
+    "definition": "The name of a Wi-Fi network.",
+    "scenario": "Users connect to Wi-Fi by selecting the SSID from available networks."
+  },
+  "SSL": {
+    "full_form": "Secure Sockets Layer",
+    "definition": "A protocol for securing internet communications, predecessor to TLS.",
+    "scenario": "Websites use SSL to encrypt data between browser and server."
+  },
+  "SSO": {
+    "full_form": "Single Sign-on",
+    "definition": "A method allowing users to access multiple systems with one login.",
+    "scenario": "Google SSO lets users access multiple services without re-entering credentials."
+  },
+  "STP": {
+    "full_form": "Shielded Twisted Pair",
+    "definition": "A type of Ethernet cable with shielding to reduce interference.",
+    "scenario": "Used in environments with high electromagnetic interference."
+  },
+  "TACACS+": {
+    "full_form": "Terminal Access Controller Access Control System Plus",
+    "definition": "A protocol for centralized authentication, authorization, and accounting.",
+    "scenario": "Network devices use TACACS+ for secure admin access."
+  },
+  "TCP/IP": {
+    "full_form": "Transmission Control Protocol/Internet Protocol",
+    "definition": "The suite of protocols that powers the internet.",
+    "scenario": "All internet communication relies on TCP/IP for reliable data transfer."
+  },
+  "TGT": {
+    "full_form": "Ticket Granting Ticket",
+    "definition": "A ticket in Kerberos authentication for obtaining service tickets.",
+    "scenario": "Users obtain TGT after login to access network resources."
+  },
+  "TKIP": {
+    "full_form": "Temporal Key Integrity Protocol",
+    "definition": "An encryption protocol used in WPA for wireless security.",
+    "scenario": "Wi-Fi networks use TKIP to secure data, though it's less secure than AES."
+  },
+  "TLS": {
+    "full_form": "Transport Layer Security",
+    "definition": "A protocol for secure communications over the internet.",
+    "scenario": "Browsers use TLS to encrypt HTTPS connections."
+  },
+  "TOTP": {
+    "full_form": "Time-based One-time Password",
+    "definition": "A one-time password that changes based on time.",
+    "scenario": "Apps like Google Authenticator generate TOTP for two-factor authentication."
+  },
+  "TPM": {
+    "full_form": "Trusted Platform Module",
+    "definition": "A hardware chip for secure storage of cryptographic keys.",
+    "scenario": "Computers use TPM for full disk encryption and secure boot."
+  },
+  "TSIG": {
+    "full_form": "Transaction Signature",
+    "definition": "A mechanism for authenticating DNS updates.",
+    "scenario": "DNS servers use TSIG to verify the authenticity of zone updates."
+  },
+  "UAT": {
+    "full_form": "User Acceptance Testing",
+    "definition": "The final testing phase where users validate software functionality.",
+    "scenario": "Before release, users test the app to ensure it meets their needs."
+  },
+  "UAV": {
+    "full_form": "Unmanned Aerial Vehicle",
+    "definition": "A drone or aircraft operated without a human pilot.",
+    "scenario": "Used for surveillance, delivery, and military operations."
+  },
+  "UDP": {
+    "full_form": "User Datagram Protocol",
+    "definition": "A connectionless protocol for sending data packets.",
+    "scenario": "Used for streaming video where speed is more important than reliability."
+  },
+  "UEFI": {
+    "full_form": "Unified Extensible Firmware Interface",
+    "definition": "A modern replacement for BIOS in computer firmware.",
+    "scenario": "UEFI provides faster boot times and better security features."
+  },
+  "UPS": {
+    "full_form": "Uninterruptable Power Supply",
+    "definition": "A device that provides backup power during outages.",
+    "scenario": "Servers use UPS to stay online during power failures."
+  },
+  "URI": {
+    "full_form": "Uniform Resource Identifier",
+    "definition": "A string identifying a resource on the internet.",
+    "scenario": "URLs are a type of URI used to locate web pages."
+  },
+  "URL": {
+    "full_form": "Universal Resource Locator",
+    "definition": "A web address specifying the location of a resource.",
+    "scenario": "Users enter URLs in browsers to access websites."
+  },
+  "USB": {
+    "full_form": "Universal Serial Bus",
+    "definition": "A standard for connecting peripherals to computers.",
+    "scenario": "Keyboards and mice connect via USB for data transfer."
+  },
+  "USB OTG": {
+    "full_form": "USB On The Go",
+    "definition": "A USB specification allowing devices to act as host or peripheral.",
+    "scenario": "Smartphones use USB OTG to connect keyboards or external drives."
+  },
+  "UTM": {
+    "full_form": "Unified Threat Management",
+    "definition": "A security appliance combining multiple security functions.",
+    "scenario": "Businesses use UTM for firewall, antivirus, and intrusion prevention in one device."
+  },
+  "UTP": {
+    "full_form": "Unshielded Twisted Pair",
+    "definition": "A type of Ethernet cable without shielding.",
+    "scenario": "Commonly used for networking in offices due to low cost."
+  },
+  "VDE": {
+    "full_form": "Virtual Desktop Environment",
+    "definition": "A virtualized desktop accessible remotely.",
+    "scenario": "Employees access VDE from home to use office applications."
+  },
+  "VDI": {
+    "full_form": "Virtual Desktop Infrastructure",
+    "definition": "A technology for hosting desktop environments on servers.",
+    "scenario": "Companies use VDI to provide consistent desktops across devices."
+  },
+  "VLAN": {
+    "full_form": "Virtual Local Area Network",
+    "definition": "A logical grouping of devices on a network regardless of physical location.",
+    "scenario": "Offices use VLANs to separate guest and employee traffic."
+  },
+  "VLSM": {
+    "full_form": "Variable Length Subnet Masking",
+    "definition": "A technique for dividing IP addresses into subnets of varying sizes.",
+    "scenario": "Network admins use VLSM to efficiently allocate IP addresses."
+  },
+  "VM": {
+    "full_form": "Virtual Machine",
+    "definition": "A software emulation of a computer system.",
+    "scenario": "Developers run VMs to test software on different operating systems."
+  },
+  "VoIP": {
+    "full_form": "Voice over IP",
+    "definition": "Technology for transmitting voice calls over IP networks.",
+    "scenario": "Skype uses VoIP to make calls over the internet."
+  },
+  "VPN": {
+    "full_form": "Virtual Private Network",
+    "definition": "A secure connection over a public network.",
+    "scenario": "Employees use VPN to access company resources securely from remote locations."
+  },
+  "VTC": {
+    "full_form": "Video Teleconferencing",
+    "definition": "Real-time video communication between multiple parties.",
+    "scenario": "Teams use VTC for meetings without traveling."
+  },
+  "WAF": {
+    "full_form": "Web Application Firewall",
+    "definition": "A firewall specifically for web applications.",
+    "scenario": "WAF protects websites from SQL injection and XSS attacks."
+  },
+  "WAP": {
+    "full_form": "Wireless Access Point",
+    "definition": "A device that connects wireless devices to a wired network.",
+    "scenario": "Routers with WAP allow Wi-Fi connections in homes."
+  },
+  "WEP": {
+    "full_form": "Wired Equivalent Privacy",
+    "definition": "An outdated encryption protocol for wireless networks.",
+    "scenario": "Replaced by WPA due to security vulnerabilities."
+  },
+  "WIDS": {
+    "full_form": "Wireless Intrusion Detection System",
+    "definition": "A system for detecting unauthorized wireless access.",
+    "scenario": "Monitors Wi-Fi networks for rogue access points."
+  },
+  "WIPS": {
+    "full_form": "Wireless Intrusion Prevention System",
+    "definition": "A system that prevents wireless intrusions.",
+    "scenario": "Blocks unauthorized devices from connecting to Wi-Fi."
+  },
+  "WORM": {
+    "full_form": "Write Once Read Many",
+    "definition": "A storage medium that allows data to be written once and read multiple times.",
+    "scenario": "Used for archival storage to prevent data alteration."
+  },
+  "WPA": {
+    "full_form": "WiFi Protected Access",
+    "definition": "A security protocol for wireless networks.",
+    "scenario": "Secures home Wi-Fi with passwords and encryption."
+  },
+  "WPA2": {
+    "full_form": "WiFi Protected Access 2",
+    "definition": "An improved version of WPA with stronger encryption.",
+    "scenario": "Most modern Wi-Fi uses WPA2 for secure connections."
+  },
+  "WPS": {
+    "full_form": "WiFi Protected Setup",
+    "definition": "A feature for easy setup of wireless security.",
+    "scenario": "Allows quick connection of devices to Wi-Fi with a PIN."
+  },
+  "WTLS": {
+    "full_form": "Wireless TLS",
+    "definition": "A security protocol for wireless communications.",
+    "scenario": "Used in WAP for secure mobile data transmission."
+  },
+  "XML": {
+    "full_form": "Extensible Markup Language",
+    "definition": "A markup language for structuring data.",
+    "scenario": "Used for configuration files and data exchange between systems."
+  },
+  "XOR": {
+    "full_form": "Exclusive Or",
+    "definition": "A logical operation used in encryption.",
+    "scenario": "Simple ciphers use XOR to combine plaintext with a key."
+  },
+  "XSRF": {
+    "full_form": "Cross-site Request Forgery",
+    "definition": "An attack tricking users into performing actions on another site.",
+    "scenario": "Malicious sites send requests to bank sites logged in by the user."
+  },
+  "XSS": {
+    "full_form": "Cross-site Scripting",
+    "definition": "An attack injecting malicious scripts into web pages.",
+    "scenario": "Hackers exploit XSS to steal cookies or redirect users."
+  }
+}
